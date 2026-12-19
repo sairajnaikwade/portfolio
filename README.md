@@ -66,6 +66,8 @@ To update NightDesk, run `npm ci`, `npm run lint` and `npm run build` in the pri
 
 </details>
 
-## Credits and licence
+## Copyright
 
-This portfolio uses the Night Desk Portfolio template by Mohammad Hassim. Its licence permits publishing the finished website and restricts redistribution of the template and its source. The editable project stays private. [Font licences](./nightdesk/font-licenses.txt) are included with the release.
+© 2026 Sairaj Naikwade. All rights reserved.
+
+This notice covers my original writing and contributions to this portfolio.
