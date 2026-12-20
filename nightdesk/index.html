@@ -13,10 +13,44 @@
     <meta property="og:image" content="https://sairajnaikwade.vercel.app/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="/favicon.png" />
+    <style>
+      html, body { margin: 0; background: #04060d; }
+      #startup { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; color: #eef3ff; font: 16px system-ui, sans-serif; text-align: center; }
+      #startup .signal-line { width: 136px; height: 2px; overflow: hidden; background: #202430; border-radius: 4px; }
+      #startup .signal-line::after { content: ""; display: block; height: 100%; width: 48%; background: linear-gradient(90deg,transparent,#ffbe79,transparent); animation: startup-sweep 1.25s ease-in-out infinite alternate; }
+      @keyframes startup-sweep { to { transform: translateX(110%); } }
+      @media (prefers-reduced-motion: reduce) { #startup .signal-line::after { animation: none; width: 100%; } }
+      #startup .recovery { display:none; }
+      #startup.failed .signal-line { display:none; }
+      #startup.failed .recovery { display:block; }
+      #startup a { color:#ffc883; margin: 0 6px; }
+    </style>
+    <noscript><style>#startup .signal-line {display:none} #startup .recovery {display:block}</style></noscript>
     <script type="module" crossorigin src="/assets/index-CRoEyOAl.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-7k9id-oF.css">
   </head>
   <body>
-    <div id="root"><div style="padding:10vh 7vw;color:#fff;background:#080c18;font:18px system-ui;min-height:100vh"><h1>Sairaj Naikwade</h1><p>Computer Engineering · Software &amp; Security</p><p>Loading my desk…</p><a style="color:#ffc883" href="/resume.pdf">Résumé</a> · <a style="color:#ffc883" href="https://github.com/sairajnaikwade">GitHub</a> · <a style="color:#ffc883" href="mailto:naikwadesairaj@gmail.com">Email</a></div></div>
+    <div id="root">
+      <div id="startup">
+        <div class="signal-line" role="status" aria-label="Opening portfolio"></div>
+        <div class="recovery">
+          <h1>Sairaj Naikwade</h1>
+          <p>Interactive portfolio unavailable</p>
+          <a href="/resume.pdf">Résumé</a>
+          <a href="https://github.com/sairajnaikwade">GitHub</a>
+          <a href="mailto:naikwadesairaj@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+    <script>
+      function showPortfolioFallback() {
+        document.getElementById('startup')?.classList.add('failed')
+      }
+      window.addEventListener('error', function(event) {
+        if (event.target instanceof HTMLScriptElement) showPortfolioFallback()
+      }, true)
+      window.addEventListener('unhandledrejection', showPortfolioFallback, {once:true})
+      setTimeout(showPortfolioFallback, 20000)
+    </script>
   </body>
 </html>
