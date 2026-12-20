@@ -28,11 +28,13 @@ On a phone, the résumé opens full screen. If WebGL is unavailable, the site di
 
 ## Selected work
 
+**Try SOC CoPilot** in the Work section. Switch between sign-ins, downloads and routine access to see how sample events affect risk and the suggested next step.
+
 I’m a final-year Computer Engineering student at Sanjivani College of Engineering, Kopargaon. My work on flood monitoring got me interested in a question I’m now exploring in cybersecurity too. **What does someone need to know before acting on an alert?**
 
 | Project | What it does | Tools |
 | --- | --- | --- |
-| **SOC CoPilot** · In progress | Helps security analysts prioritise alerts. My work includes event ingestion and database migrations. | Python, FastAPI, PostgreSQL, React, Docker |
+| [SOC CoPilot](https://github.com/sairajnaikwade/adaptive-soc-copilot/tree/dev) | Ranks security alerts and explains the evidence behind each score. | Python, Node.js, PostgreSQL, React, Docker |
 | [SafeWaters](https://github.com/sairajnaikwade/Flood-Monitoring-System-IoT) | Combines water-level readings and weather forecasts to show changing flood risk. | IoT sensors, weather APIs |
 | [Repair Desk](https://github.com/sairajnaikwade/repair-desk) | Tracks customer requests, repair jobs and parts for a tractor workshop in Rahata. | React, Node.js, MySQL |
 | [Zero Hunger](https://github.com/sairajnaikwade/Zero-Hunger) | Connects people donating surplus food with NGOs and recipients. | PHP, JavaScript, CSS |
