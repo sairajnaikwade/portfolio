@@ -28,7 +28,7 @@ On a phone, the résumé opens full screen. If WebGL is unavailable, the site di
 
 ## Selected work
 
-**Try SOC CoPilot** in the Work section. Switch between sign-ins, downloads and routine access to see how sample events affect risk and the suggested next step.
+[**Try SOC CoPilot Orbit**](https://sairajnaikwade.vercel.app/#soc) in the Work section. Replay a simulated incident from detection to response. Choose **Explore dashboard** to browse four read-only prototype screenshots.
 
 I’m a final-year Computer Engineering student at Sanjivani College of Engineering, Kopargaon. My work on flood monitoring got me interested in a question I’m now exploring in cybersecurity too. **What does someone need to know before acting on an alert?**
 
